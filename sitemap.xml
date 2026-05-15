@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://ldsadmin.cz/</loc>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://ldsadmin.cz/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ldsadmin.cz/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ldsadmin.cz/" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://ldsadmin.cz/en/</loc>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://ldsadmin.cz/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ldsadmin.cz/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ldsadmin.cz/" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://ldsadmin.cz/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://ldsadmin.cz/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ldsadmin.cz/en/privacy.html" />
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://ldsadmin.cz/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://ldsadmin.cz/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ldsadmin.cz/en/privacy.html" />
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://ldsadmin.cz/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://ldsadmin.cz/terms.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ldsadmin.cz/en/terms.html" />
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://ldsadmin.cz/en/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://ldsadmin.cz/terms.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ldsadmin.cz/en/terms.html" />
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="136" viewBox="0 0 370 136" role="img" aria-labelledby="title desc">
+  <title id="title">LDS Admin</title>
+  <desc id="desc">LDS Admin logo with electric transmission tower symbol</desc>
+  <g fill="none" stroke="#1779E8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M54 6h38l6 23H47L54 6Z"/>
+    <path d="M72 6 31 130h84L72 6Z"/>
+    <path d="M47 29 8 47"/>
+    <path d="M97 29 137 47"/>
+    <path d="M39 57h66"/>
+    <path d="M36 78H16"/>
+    <path d="M108 78h21"/>
+    <circle cx="13" cy="78" r="6"/>
+    <circle cx="134" cy="78" r="6"/>
+    <path d="M8 57h12"/>
+    <path d="M8 68h12"/>
+    <path d="M8 79h12"/>
+    <path d="M125 57h12"/>
+    <path d="M125 68h12"/>
+    <path d="M125 79h12"/>
+    <path d="M48 30 98 58"/>
+    <path d="M96 30 42 58"/>
+    <path d="M42 58 105 96"/>
+    <path d="M103 58 39 96"/>
+    <path d="M39 96 115 130"/>
+    <path d="M105 96 31 130"/>
+    <path d="M43 130h58"/>
+  </g>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" fill="#465FFF">
+    <text x="162" y="59" font-size="56" font-weight="850" letter-spacing="1">LDS</text>
+    <text x="162" y="116" font-size="56" font-weight="760" letter-spacing="-.5">Admin</text>
+  </g>
+</svg>
